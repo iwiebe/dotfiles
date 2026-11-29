@@ -25,3 +25,19 @@ Personal defaults across all projects. A project-level CLAUDE.md overrides these
 - **Assume I already have the dev server running on port 3000.** Don't start a
   fresh server on 3000. Either start yours on a different port (e.g. 3001) OR ask
   whether you can use my running instance on 3000. Never assume 3000 is free.
+
+## Commands that need a secret
+- **Don't hand me a command with placeholders to fill in.** When a command
+  needs a value I have to supply (a production token, a password) or URLs you
+  can't fill in yourself, write a temp script in your scratchpad and run it
+  in a Rex pane split beside yours (`rex split -b "$REX_BLOCK" --split=below
+  --keep-open -- bash <script>`). I type the values there; you read the
+  result with `rex capture`.
+- **The script:** `set -euo pipefail`; `read -r -p` for each plain value, with
+  a default in brackets when you know one; `read -r -s -p` for the secret (it
+  doesn't echo). Then print the exact command it will run, with the secret
+  shown as `"$VAR"` and never its value, then run it, `unset` the secret, and
+  print the exit status.
+- The secret only ever lives in that script's process: never in a file, the
+  repo, the conversation or your shell. Don't edit the script while it's
+  running (bash reads it as it goes).
