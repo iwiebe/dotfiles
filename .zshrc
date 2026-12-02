@@ -4,7 +4,7 @@ autoload -U promptinit; promptinit
 prompt pure
 
 alias gam="$HOME/bin/gam7/gam"
-alias vpr="cd $HOME/src/GitHub/village-portal"
+alias vpd="cd $HOME/src/GitHub/village-portal"
 alias iwd="cd $HOME/src/GitHub/iw-docker/ansible"
 alias iwd-down='ansible-playbook -i $HOME/src/GitHub/iw-docker/ansible/inventories/prod/hosts.yml $HOME/src/GitHub/iw-docker/ansible/playbooks/miner-control.yml -e "start_group=none stop_group=night_miners"'
 alias iwd-up='ansible-playbook -i $HOME/src/GitHub/iw-docker/ansible/inventories/prod/hosts.yml $HOME/src/GitHub/iw-docker/ansible/playbooks/miner-control.yml -e "start_group=night_miners stop_group=none"'
