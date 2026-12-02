@@ -70,3 +70,6 @@ gwr() {
 alias gwl="git worktree list"
 
 ulimit -n 65536
+
+# Vite+ bin (https://viteplus.dev)
+[ -f "$HOME/.config/vite-plus/env" ] && . "$HOME/.config/vite-plus/env"

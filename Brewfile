@@ -36,6 +36,8 @@ brew "rclone"
 brew "stow"
 # Terminal multiplexer
 brew "tmux"
+# Unified toolchain and entry point for web development
+brew "vite-plus"
 # Feature-rich command-line audio/video downloader
 brew "yt-dlp"
 # Desktop password and login vault
