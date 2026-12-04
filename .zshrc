@@ -13,6 +13,9 @@ iwd-down() {
 iwd-up() {
   ansible-playbook -i $HOME/src/GitHub/iw-docker/ansible/inventories/prod/hosts.yml $HOME/src/GitHub/iw-docker/ansible/playbooks/miner-control.yml -e "start_group=${1:-night_miners} stop_group=none"
 }
+iwd-inv() {
+  cat $HOME/src/GitHub/iw-docker/ansible/inventories/prod/hosts.yml
+}
 
 export PATH=$PATH:~/src/Qt/Tools/CMake
 export PATH=$PATH:~/src/Qt/Tools/ninja
