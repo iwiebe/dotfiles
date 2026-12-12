@@ -16,8 +16,6 @@ brew "gh"
 brew "git-lfs"
 # CLI for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more
 brew "googleworkspace-cli"
-# Agent multiplexer that lives in your terminal
-brew "herdr", restart_service: :changed
 # Lightweight and flexible command-line JSON processor (required by statusline.sh)
 brew "jq"
 # Simple terminal UI for git commands
@@ -28,6 +26,8 @@ brew "mas"
 brew "node@24", link: true
 # Fast, disk space efficient package manager
 brew "pnpm"
+# Drop-in replacement for Terraform. Infrastructure as Code Tool
+brew "opentofu"
 # Pretty, minimal and fast ZSH prompt
 brew "pure"
 # Rsync for cloud storage
